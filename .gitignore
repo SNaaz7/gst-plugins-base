@@ -69,3 +69,5 @@ Build
 /test-driver
 *.trs
 *.log
+config.bat
+node_modules
