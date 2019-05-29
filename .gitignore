@@ -72,3 +72,5 @@ Build
 
 /build
 /subprojects
+config.bat
+node_modules
